@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Md. Abir Arefin Khan — Educator & SE Graduate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink:     '#0f1923',
+            paper:   '#f7f5f0',
+            accent:  '#1a6b4a',
+            accent2: '#e8f5ee',
+            muted:   '#6b7280',
+            rule:    '#ddd8ce',
+          },
+          fontFamily: {
+            serif: ['"DM Serif Display"', 'serif'],
+            sans:  ['Inter', 'sans-serif'],
+            mono:  ['"JetBrains Mono"', 'monospace'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #f7f5f0; color: #0f1923; }
+    .hero-bg::before {
+      content: '';
+      position: absolute; top: 0; right: 0;
+      width: 45%; height: 100%;
+      background: #e8f5ee;
+      clip-path: polygon(12% 0, 100% 0, 100% 100%, 0% 100%);
+      z-index: 0;
+    }
+    .tag-line::before {
+      content: '';
+      display: inline-block;
+      width: 28px; height: 2px;
+      background: #1a6b4a;
+      margin-right: 0.6rem;
+      vertical-align: middle;
+    }
+    .nav-link {
+      position: relative;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #6b7280;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      padding-bottom: 2px;
+      transition: color 0.2s;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      height: 2px;
+      background: #1a6b4a;
+      transform: scaleX(0);
+      transition: transform 0.2s;
+    }
+    .nav-link:hover { color: #1a6b4a; }
+    .nav-link:hover::after { transform: scaleX(1); }
+    .nav-link.active { color: #1a6b4a; }
+    .nav-link.active::after { transform: scaleX(1); }
+    section { scroll-margin-top: 60px; }
+  </style>
+</head>
+<body class="bg-paper text-ink">
+
+  <!-- FIXED NAV -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-paper/95 backdrop-blur border-b border-rule flex justify-between items-center px-[5vw] h-[60px]">
+    <div class="font-mono text-sm font-medium text-accent tracking-wider">abir.arefin</div>
+    <ul class="hidden md:flex gap-8 list-none">
+      <li><a href="#about"     class="nav-link">About</a></li>
+      <li><a href="#teaching"  class="nav-link">Teaching</a></li>
+      <li><a href="#skills"    class="nav-link">Skills</a></li>
+      <li><a href="#projects"  class="nav-link">Projects</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+    </ul>
+    <!-- Mobile menu button -->
+    <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu">
+      <span class="w-5 h-0.5 bg-ink block"></span>
+      <span class="w-5 h-0.5 bg-ink block"></span>
+      <span class="w-5 h-0.5 bg-ink block"></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="hidden fixed top-[60px] left-0 right-0 z-40 bg-paper border-b border-rule px-[5vw] py-4 md:hidden">
+    <ul class="flex flex-col gap-4 list-none">
+      <li><a href="#about"     class="nav-link" onclick="closeMobile()">About</a></li>
+      <li><a href="#teaching"  class="nav-link" onclick="closeMobile()">Teaching</a></li>
+      <li><a href="#skills"    class="nav-link" onclick="closeMobile()">Skills</a></li>
+      <li><a href="#projects"  class="nav-link" onclick="closeMobile()">Projects</a></li>
+      <li><a href="#education" class="nav-link" onclick="closeMobile()">Education</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-bg relative min-h-screen flex items-center px-[5vw] pt-28 pb-16 overflow-hidden">
+    <div class="relative z-10 max-w-2xl">
+      <div class="tag-line font-mono text-xs text-accent uppercase tracking-[0.12em] mb-5">SE Graduate &amp; Aspiring Educator</div>
+      <h1 class="font-serif text-5xl md:text-7xl leading-[1.1] text-ink mb-6">
+        Teaching tech<br/>that <em class="italic text-accent">actually</em><br/>makes sense.
+      </h1>
+      <p class="text-base text-muted max-w-md mb-10 leading-relaxed">
+        I'm Abir — a Software Engineering graduate from Daffodil International University with a CGPA of 3.82, on a mission to become a university lecturer and online educator who makes complex concepts genuinely accessible.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#teaching" class="inline-flex items-center gap-2 bg-accent text-white px-6 py-3 rounded text-sm font-semibold tracking-wide hover:bg-[#155c3e] hover:-translate-y-0.5 transition-all">See My Teaching Areas</a>
+        <a href="#about" class="inline-flex items-center gap-2 border border-accent text-accent px-6 py-3 rounded text-sm font-semibold tracking-wide hover:bg-accent2 transition-all">Learn More</a>
+      </div>
+      <div class="mt-14 pt-8 border-t border-rule flex flex-wrap gap-10">
+        <div>
+          <div class="font-serif text-3xl text-accent leading-none">3.82</div>
+          <div class="text-xs text-muted uppercase tracking-widest mt-1">CGPA / 4.0</div>
+        </div>
+        <!-- <div>
+          <div class="font-serif text-3xl text-accent leading-none">3</div>
+          <div class="text-xs text-muted uppercase tracking-widest mt-1">Core Subjects</div>
+        </div> -->
+        <div>
+          <div class="font-serif text-3xl text-accent leading-none">2</div>
+          <div class="text-xs text-muted uppercase tracking-widest mt-1">Languages</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-white px-[5vw] py-24">
+    <div class="font-mono text-xs text-accent uppercase tracking-[0.14em] mb-2">About Me</div>
+    <h2 class="font-serif text-4xl md:text-5xl text-ink mb-10 leading-tight">The educator behind the code</h2>
+    <div class="grid md:grid-cols-2 gap-16 items-start">
+      <div class="space-y-4 text-muted leading-[1.85]">
+        <p>I'm a fresh <strong class="text-ink font-semibold">Software Engineering graduate</strong> with a deep passion for education. While many in tech focus on building, I've found my true strength in <strong class="text-ink font-semibold">explaining</strong> — breaking down complex ideas into clear, intuitive concepts that genuinely stick.</p>
+        <p>My goal is to pursue a career as a <strong class="text-ink font-semibold">university lecturer</strong> and <strong class="text-ink font-semibold">online course creator</strong>, where I can bridge the gap between technical knowledge and real understanding for students across Bangladesh and beyond.</p>
+        <p>I believe that knowing something is only half the value — being able to communicate it clearly is what truly transforms learning. That belief drives everything I do.</p>
+      </div>
+      <div class="space-y-4">
+        <!-- <div class="bg-paper border border-rule rounded-lg p-6">
+          <h4 class="font-mono text-xs text-accent uppercase tracking-widest mb-3">Teaching Focus Areas</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Machine Learning</span>
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Intro to SWE</span>
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Management Info Systems</span>
+          </div>
+        </div> -->
+        <div class="bg-paper border border-rule rounded-lg p-6">
+          <h4 class="font-mono text-xs text-accent uppercase tracking-widest mb-3">Open To</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Teaching Assistant</span>
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Guest Lecturing</span>
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Online Courses</span>
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Academic Mentorship</span>
+          </div>
+        </div>
+        <div class="bg-paper border border-rule rounded-lg p-6">
+          <h4 class="font-mono text-xs text-accent uppercase tracking-widest mb-3">Languages</h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">Bangla (Native)</span>
+            <span class="bg-accent2 text-accent text-xs font-semibold px-3 py-1 rounded-full">English (Fluent)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHING -->
+  <!-- <section id="teaching" class="bg-paper px-[5vw] py-24">
+    <div class="font-mono text-xs text-accent uppercase tracking-[0.14em] mb-2">Teaching Areas</div>
+    <h2 class="font-serif text-4xl md:text-5xl text-ink mb-3 leading-tight">Subjects I love to teach</h2>
+    <p class="text-muted text-base max-w-xl mb-12 leading-relaxed">These are the areas where I combine strong theoretical knowledge with a genuine ability to explain clearly and engagingly.</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white border border-rule rounded-lg p-8 hover:-translate-y-1 hover:shadow-xl transition-all">
+        <span class="text-4xl mb-4 block">🤖</span>
+        <h3 class="font-serif text-xl text-ink mb-2">Machine Learning</h3>
+        <p class="text-sm text-muted leading-relaxed">From supervised learning to neural networks, I enjoy making ML concepts approachable — using real-world analogies that replace confusion with clarity.</p>
+      </div>
+      <div class="bg-white border border-rule rounded-lg p-8 hover:-translate-y-1 hover:shadow-xl transition-all">
+        <span class="text-4xl mb-4 block">💻</span>
+        <h3 class="font-serif text-xl text-ink mb-2">Introduction to Software Engineering</h3>
+        <p class="text-sm text-muted leading-relaxed">Covering SDLC, design patterns, and software principles — I focus on helping beginners build a solid conceptual foundation before diving into code.</p>
+      </div>
+      <div class="bg-white border border-rule rounded-lg p-8 hover:-translate-y-1 hover:shadow-xl transition-all">
+        <span class="text-4xl mb-4 block">📊</span>
+        <h3 class="font-serif text-xl text-ink mb-2">Management Information Systems</h3>
+        <p class="text-sm text-muted leading-relaxed">Bridging business and technology, I help students understand how information systems drive organizational decisions and strategy.</p>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- SKILLS -->
+  <section id="skills" class="bg-white px-[5vw] py-24">
+    <div class="font-mono text-xs text-accent uppercase tracking-[0.14em] mb-2">Skills</div>
+    <h2 class="font-serif text-4xl md:text-5xl text-ink mb-3 leading-tight">What I bring to the table</h2>
+    <p class="text-muted text-base max-w-xl mb-12 leading-relaxed">A combination of technical knowledge, communication strengths, and practical tools.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-paper border border-rule rounded-lg p-6">
+        <h4 class="font-mono text-xs text-accent uppercase tracking-widest mb-4 pb-3 border-b border-rule">Programming</h4>
+        <div class="space-y-2 text-sm text-ink">
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Python</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> JavaScript</div>
+        </div>
+      </div>
+      <div class="bg-paper border border-rule rounded-lg p-6">
+        <h4 class="font-mono text-xs text-accent uppercase tracking-widest mb-4 pb-3 border-b border-rule">Web Development</h4>
+        <div class="space-y-2 text-sm text-ink">
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> React</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Tailwind CSS</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> HTML &amp; CSS</div>
+        </div>
+      </div>
+      <div class="bg-paper border border-rule rounded-lg p-6">
+        <h4 class="font-mono text-xs text-accent uppercase tracking-widest mb-4 pb-3 border-b border-rule">Tools &amp; Platforms</h4>
+        <div class="space-y-2 text-sm text-ink">
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Git</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Power BI</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> VS Code</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> MS Office Suite</div>
+        </div>
+      </div>
+      <div class="bg-paper border border-rule rounded-lg p-6">
+        <h4 class="font-mono text-xs text-accent uppercase tracking-widest mb-4 pb-3 border-b border-rule">Soft Skills</h4>
+        <div class="space-y-2 text-sm text-ink">
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Communication</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Problem Solving</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Management</div>
+          <div class="flex items-center gap-2"><span class="text-accent text-xs">▸</span> Quick Learner</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT -->
+  <section id="projects" class="bg-paper px-[5vw] py-24">
+    <div class="font-mono text-xs text-accent uppercase tracking-[0.14em] mb-2">Projects</div>
+    <h2 class="font-serif text-4xl md:text-5xl text-ink mb-3 leading-tight">What I've built</h2>
+    <p class="text-muted text-base max-w-xl mb-12 leading-relaxed">Hands-on projects that demonstrate my technical skills and passion for education-focused solutions.</p>
+    <div class="bg-ink text-white rounded-xl p-10">
+      <div class="font-mono text-xs text-accent uppercase tracking-widest mb-3">Featured Project</div>
+      <h3 class="font-serif text-3xl mb-4 leading-tight">Online English Learning Platform</h3>
+      <p class="text-sm text-slate-400 leading-relaxed mb-3">A full-featured web application designed to make English learning accessible and engaging. Built with a focus on clean UI, mobile responsiveness, and a smooth user experience.</p>
+      <p class="text-sm text-slate-400 leading-relaxed mb-6">Features include course exploration, categorized tutorials, and certificate generation — reflecting my interest in building educational technology.</p>
+      <div class="flex flex-wrap gap-2">
+        <span class="bg-white/10 text-slate-200 font-mono text-xs px-3 py-1 rounded">React</span>
+        <span class="bg-white/10 text-slate-200 font-mono text-xs px-3 py-1 rounded">Tailwind CSS</span>
+        <span class="bg-white/10 text-slate-200 font-mono text-xs px-3 py-1 rounded">DaisyUI</span>
+        <span class="bg-white/10 text-slate-200 font-mono text-xs px-3 py-1 rounded">Responsive Design</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="bg-white px-[5vw] py-24">
+    <div class="font-mono text-xs text-accent uppercase tracking-[0.14em] mb-2">Education</div>
+    <h2 class="font-serif text-4xl md:text-5xl text-ink mb-12 leading-tight">Academic background</h2>
+    <div class="max-w-2xl space-y-10">
+      <div class="grid grid-cols-[100px_1fr] gap-6 relative">
+        <div class="absolute left-[99px] top-[22px] bottom-[-2.5rem] w-px bg-rule"></div>
+        <div class="font-mono text-xs text-accent font-medium pt-1 text-right">2026</div>
+        <div class="relative">
+          <div class="absolute -left-[21px] top-1.5 w-3.5 h-3.5 rounded-full bg-accent border-2 border-white"></div>
+          <h4 class="font-serif text-lg text-ink mb-1">B.Sc in Software Engineering</h4>
+          <div class="text-sm text-muted mb-2">Daffodil International University, Dhaka</div>
+          <span class="inline-block bg-accent2 text-accent font-mono text-xs font-semibold px-2 py-0.5 rounded">CGPA: 3.82 / 4.00</span>
+        </div>
+      </div>
+      <div class="grid grid-cols-[100px_1fr] gap-6 relative">
+        <div class="absolute left-[99px] top-[22px] bottom-[-2.5rem] w-px bg-rule"></div>
+        <div class="font-mono text-xs text-accent font-medium pt-1 text-right">2019</div>
+        <div class="relative">
+          <div class="absolute -left-[21px] top-1.5 w-3.5 h-3.5 rounded-full bg-accent border-2 border-white"></div>
+          <h4 class="font-serif text-lg text-ink mb-1">Higher Secondary Certificate (HSC)</h4>
+          <div class="text-sm text-muted mb-2">Bangladesh Navy College, Dhaka</div>
+          <span class="inline-block bg-accent2 text-accent font-mono text-xs font-semibold px-2 py-0.5 rounded">GPA: 5.00 / 5.00</span>
+        </div>
+      </div>
+      <div class="grid grid-cols-[100px_1fr] gap-6 relative">
+        <div class="font-mono text-xs text-accent font-medium pt-1 text-right">2017</div>
+        <div class="relative">
+          <div class="absolute -left-[21px] top-1.5 w-3.5 h-3.5 rounded-full bg-accent border-2 border-white"></div>
+          <h4 class="font-serif text-lg text-ink mb-1">Secondary School Certificate (SSC)</h4>
+          <div class="text-sm text-muted mb-2">Sher-E Bangla Nagar Govt. Boys' High School</div>
+          <span class="inline-block bg-accent2 text-accent font-mono text-xs font-semibold px-2 py-0.5 rounded">GPA: 5.00 / 5.00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER WITH CONTACT -->
+  <footer class="bg-ink text-white px-[5vw] py-16">
+    <div class="max-w-xl mx-auto text-center">
+      <div class="font-mono text-xs text-accent uppercase tracking-[0.14em] mb-2">Contact</div>
+      <h2 class="font-serif text-4xl text-white mb-4 leading-tight">Let's connect</h2>
+      <p class="text-slate-400 mb-10 leading-relaxed">Whether you're an academic, fellow educator, or e-learning creator — I'd love to connect, collaborate, and grow together.</p>
+      <div class="flex flex-wrap justify-center gap-4 mb-12">
+        <a href="mailto:abeerarefin10025@gmail.com" class="inline-flex items-center gap-2 border border-white/20 rounded-lg px-5 py-3 text-sm font-medium text-white hover:border-accent hover:bg-accent/20 transition-all">
+          ✉️ Gmail
+        </a>
+        <a href="tel:+8801533399752" class="inline-flex items-center gap-2 border border-white/20 rounded-lg px-5 py-3 text-sm font-medium text-white hover:border-accent hover:bg-accent/20 transition-all">
+          📞 +880 1533 399752
+        </a>
+        <a href="www.linkedin.com/in/md-abir-arefin-khan-0527a330a" target="_blank" class="inline-flex items-center gap-2 border border-white/20 rounded-lg px-5 py-3 text-sm font-medium text-white hover:border-accent hover:bg-accent/20 transition-all">
+          💼 LinkedIn
+        </a>
+      </div>
+      <div class="border-t border-white/10 pt-8">
+        <p class="font-mono text-xs text-slate-500 tracking-wider">Built with intention by <span class="text-accent">Md. Abir Arefin Khan</span> · Dhaka, Bangladesh · 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    function closeMobile() {
+      mobileMenu.classList.add('hidden');
+    }
+
+    // Active nav link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 80;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
